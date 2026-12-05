@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">immurok-notify</title>
+  <desc id="desc">A menu bar status dot, a sound and a notification when your immurok connects to or disconnects from a Mac.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#161d38"/>
+    </linearGradient>
+    <radialGradient id="glowGreen" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#30d158" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#30d158" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRed" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff453a" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ff453a" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame">
+      <rect width="1280" height="400" rx="28"/>
+    </clipPath>
+    <symbol id="print" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M4.5 13v-2.5a7.5 7.5 0 0 1 15 0V15"/>
+        <path d="M8.25 19.5v-9a3.75 3.75 0 0 1 7.5 0v7"/>
+        <path d="M12 10.5v10"/>
+        <path d="M4.5 16.5v1.5"/>
+        <path d="M19.5 18.5v0.5"/>
+      </g>
+    </symbol>
+  </defs>
+
+  <g clip-path="url(#frame)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect width="1280" height="400" fill="url(#bg)"/>
+    <circle cx="1040" cy="90" r="300" fill="url(#glowGreen)"/>
+    <circle cx="1180" cy="380" r="260" fill="url(#glowRed)"/>
+
+    <g transform="translate(80 0)">
+      <rect y="78" width="254" height="32" rx="16" fill="#ffffff" fill-opacity="0.08"/>
+      <circle cx="18" cy="94" r="5" fill="#30d158"/>
+      <text x="32" y="99.5" font-size="15" font-weight="600" fill="#c6cfe6" letter-spacing="0.6">macOS MENU BAR UTILITY</text>
+
+      <text y="186" font-size="68" font-weight="800" fill="#ffffff" letter-spacing="-1.5">immurok-notify</text>
+
+      <text y="236" font-size="23" fill="#a9b4d0">Know the moment your immurok connects to this Mac,</text>
+      <text y="268" font-size="23" fill="#a9b4d0">or leaves it for another one.</text>
+
+      <g font-size="15" font-weight="600" fill="#dfe5f5">
+        <rect y="304" width="72" height="32" rx="8" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+        <text x="36" y="325" text-anchor="middle">Swift</text>
+        <rect x="84" y="304" width="72" height="32" rx="8" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+        <text x="120" y="325" text-anchor="middle">IOKit</text>
+        <rect x="168" y="304" width="128" height="32" rx="8" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+        <text x="232" y="325" text-anchor="middle">LaunchAgent</text>
+        <rect x="308" y="304" width="184" height="32" rx="8" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+        <text x="400" y="325" text-anchor="middle">No Input Monitoring</text>
+      </g>
+    </g>
+
+    <g transform="translate(800 62)">
+      <rect width="400" height="40" rx="12" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.14"/>
+      <g fill="#ffffff" fill-opacity="0.45">
+        <rect x="150" y="14" width="22" height="12" rx="3"/>
+        <circle cx="200" cy="20" r="7"/>
+        <rect x="226" y="13" width="18" height="14" rx="4"/>
+      </g>
+      <g color="#ffffff">
+        <use href="#print" x="262" y="9" width="22" height="22"/>
+      </g>
+      <circle cx="285" cy="27" r="6.5" fill="#161d38"/>
+      <circle cx="285" cy="27" r="4.5" fill="#30d158"/>
+      <text x="382" y="25.5" font-size="15" font-weight="600" fill="#ffffff" fill-opacity="0.85" text-anchor="end">Sat 9:41</text>
+
+      <g transform="translate(0 64)">
+        <rect width="400" height="92" rx="18" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.16"/>
+        <rect x="18" y="22" width="48" height="48" rx="12" fill="#30d158" fill-opacity="0.18"/>
+        <g color="#30d158">
+          <use href="#print" x="27" y="31" width="30" height="30"/>
+        </g>
+        <text x="84" y="42" font-size="18" font-weight="700" fill="#ffffff">immurok</text>
+        <text x="84" y="67" font-size="16" fill="#c6cfe6">Connected to: MacBook Pro</text>
+        <circle cx="372" cy="36" r="5" fill="#30d158"/>
+      </g>
+
+      <g transform="translate(0 172)" opacity="0.72">
+        <rect width="400" height="92" rx="18" fill="#ffffff" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.12"/>
+        <rect x="18" y="22" width="48" height="48" rx="12" fill="#ff453a" fill-opacity="0.18"/>
+        <g color="#ff453a">
+          <use href="#print" x="27" y="31" width="30" height="30"/>
+        </g>
+        <text x="84" y="42" font-size="18" font-weight="700" fill="#ffffff">immurok</text>
+        <text x="84" y="67" font-size="16" fill="#c6cfe6">Disconnected from: MacBook Pro</text>
+        <circle cx="372" cy="36" r="5" fill="#ff453a"/>
+      </g>
+    </g>
+  </g>
+</svg>
